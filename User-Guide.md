@@ -15,7 +15,7 @@
 <img width="800" alt="listpassword" src="https://user-images.githubusercontent.com/89955451/235325169-7959f41d-dd08-4937-aae2-d86bdafb80b0.png">
 
 
-### For security reasons, the password is not shown outright, but to access the password, you have to click the "Show Password" button under the account information. Once you reveal the password it should look like this: 
+### For security reasons, the password is not shown outright, but to access the password, you have to click the "View Password" button under the account information. Once you reveal the password it should look like this: 
 
 <img width="800" alt="listpassword-reveal" src="https://user-images.githubusercontent.com/89955451/235325220-48d92590-1484-4616-8db8-b66e85c2ea03.png">
 
