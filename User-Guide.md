@@ -28,5 +28,12 @@
 <img width="721" alt="delete" src="https://user-images.githubusercontent.com/89955451/235325252-bedf5e93-b667-4234-ba19-859b94679134.png">
 
 
+---
 
+## Security 
 
+Regarding the use of our application, it is not connected to any online database, so all password input will be stored locally meaning no one but the user will have access to the. When the application is open please be cautious about who has access to your computer in order to ensure privacy. 
+
+## Release license 
+
+Our release license is the MIT License
