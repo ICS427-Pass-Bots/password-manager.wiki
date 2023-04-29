@@ -1,4 +1,4 @@
-# Contact Us
+## Passbots:
 
 ### Benny Trieu Email: trieu6@hawaii.edu
 ### Cole Amparo Email: camparo@hawaii.edu
